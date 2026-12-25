@@ -46,9 +46,17 @@ Read this first in any later session on this project.
   which copy they have (CHANGELOG heading, go.mod `go` line and Norma version).
 - Did not modify or push anything: read-only review, repo cloned anonymously.
 
+### Later in session 1
+- User chose "Sync fork with upstream". The fork `mdutton27/artex` main was fast-forwarded from
+  `becc47a` (28 Nov 2026) to upstream `339f198` (25 Dec 2026), 1745 commits, no force push.
+  The GitHub merge-upstream API is blocked through the session proxy, so it was done with
+  `git push origin upstream/main:main` after confirming ancestry with full history.
+- The review docs were pushed on branch `claude/artex-security-review` and a draft PR opened:
+  https://github.com/mdutton27/artex/pull/1 (docs only, rebased onto the synced main).
+- A memory note (`project-artex-security-review`) records the verdict and this journal's location.
+
 ### Open items / next steps
-- User to confirm the downloaded commit matches upstream late-Dec 2026.
+- User to confirm the downloaded ZIP matches upstream late-Dec 2026 (command in the report).
 - Run `govulncheck ./...` and `npm audit fix` locally.
-- If the user wants, sync the fork with upstream (it is far behind).
-- No pull request or upstream issue filed; findings 1-6 could be reported via the project's
-  private advisory form if the user wishes.
+- Merge or close the draft PR; the journal lives on that branch until merged.
+- Findings 1-6 could be reported to the project via its private advisory form if the user wishes.
